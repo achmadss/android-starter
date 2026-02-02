@@ -3,6 +3,7 @@ package com.example.androidstarter.base
 import android.app.Application
 import android.util.Log
 import com.example.core.di.coreModule
+import com.example.data.di.dataModule
 import com.example.domain.di.domainModule
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.context.startKoin
@@ -31,6 +32,7 @@ class MainApplication: Application() {
             modules(
                 listOf(
                     coreModule,
+                    dataModule,
                     domainModule,
                 )
             )

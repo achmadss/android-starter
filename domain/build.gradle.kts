@@ -42,6 +42,4 @@ dependencies {
     implementation(platform(libs.koin.bom))
     implementation(libs.koin.android)
 
-    implementation(project(":core"))
-    implementation(project(":data"))
 }
